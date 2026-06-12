@@ -1,0 +1,12 @@
+{
+    "name": "gestion-interne/app",
+    "description": "Application de Gestion Interne",
+    "require": {
+        "php": "^7.2",
+        "phpoffice/phpspreadsheet": "^1.29",
+        "php-pdf/pdf-lib": "*"
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}
